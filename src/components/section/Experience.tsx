@@ -1,0 +1,136 @@
+import { Card, CardContent, CardHeader, CardTitle } from '../ui/card';
+import { Calendar, MapPin } from 'lucide-react';
+import { useDarkMode } from '../../contexts/DarkModeContext';
+import { useThemeColors } from '../../hooks/useThemeColors';
+
+const Experience = () => {
+  const { isDarkMode } = useDarkMode();
+  const themeColors = useThemeColors();
+  const experiences = [
+  {
+    title: "Full Stack Web Development",
+    company: "PT. ADR AGRO",
+    location: "Indonesia",
+    period: "Feb 2026 - Present",
+    description: [
+      "Developed and maintained Laravel-based internal web applications by implementing frontend interfaces, backend functionality, database integration, and responsive user interfaces to support business operations",
+      "Performed application testing, debugging, and feature enhancements to improve system reliability, usability, and overall application performance",
+      "Utilized Epicor and Ascend ERP to process Purchase Request Forms (PRF) and Purchase Requisitions (PR), supporting IT procurement activities across multiple companies within the ADR AGRO Group",
+      "Managed procurement documentation, payment records, and IT asset information using GLPI, ensuring accurate documentation, data consistency, and compliance with internal procedures",
+      "Collaborated with software developers, IT personnel, vendors, and internal stakeholders to support application development and daily IT operational processes"
+    ]
+  },
+  {
+    title: "General Secretary",
+    company: "Data Science Club",
+    location: "BINUS University",
+    period: "Feb 2025 - Jan 2026",
+    description: [
+      "Established structured documentation and administrative workflows that improved project organization and information accessibility across multiple organizational programs",
+      "Coordinated communication between internal divisions and external stakeholders to ensure timely execution of meetings, events, and strategic initiatives",
+      "Managed official documentation, reports, and meeting records to support organizational evaluation and long-term knowledge management"
+    ]
+  },
+  {
+    title: "Chair, Seminar DSC 2024",
+    company: "Data Science Club — \"Unveiling AI Magic in Data Science for the Next Generation\"",
+    location: "BINUS University",
+    period: "Jun 2024 - Oct 2024",
+    description: [
+      "Led the end-to-end planning and execution of a 200-participant technology seminar by coordinating cross-functional committees, managing project timelines, overseeing budgeting, and communicating with speakers and vendors",
+      "Successfully delivered the event while maintaining efficient budget utilization and comprehensive post-event reporting",
+      "Collaborated with multiple divisions to ensure seamless event operations and participant engagement"
+    ]
+  },
+  {
+    title: "Freshmen Leader & Partner",
+    company: "First Year Program, BINUS University",
+    location: "BINUS University",
+    period: "Sep 2024 - Sep 2025",
+    description: [
+      "Mentored first-year students through their academic transition by providing guidance on university systems, study planning, project assignments, and examination preparation",
+      "Conducted regular one-on-one mentoring sessions to foster academic adaptation, personal development, and campus engagement"
+    ]
+  },
+  {
+    title: "Volunteer Teacher",
+    company: "Teach For Indonesia",
+    location: "Indonesia",
+    period: "Volunteer",
+    description: [
+      "Facilitated creative learning activities for kindergarten students through interactive educational programs that promoted creativity, teamwork, and cognitive development",
+      "Assisted teachers in delivering engaging classroom activities while creating a positive and supportive learning environment"
+    ]
+  }
+];
+
+  return (
+    <section id="experience" className="py-8 relative" style={{
+      background: themeColors.background.sections?.experience || themeColors.background.gradient,
+      transition: 'background 0.3s ease-in-out'
+    }}>
+      {/* Subtle gradient overlay for top edge blending */}
+      <div
+        className="absolute top-0 left-0 right-0 pointer-events-none"
+        style={{
+          height: '60px',
+          background: isDarkMode
+            ? `linear-gradient(180deg, ${themeColors.background.gradientEnd} 0%, transparent 100%)`
+            : `linear-gradient(180deg, ${themeColors.colors.pink[25]} 0%, transparent 100%)`,
+          zIndex: 1
+        }}
+      />
+      {/* Subtle gradient overlay for bottom edge blending to white divider */}
+      <div
+        className="absolute bottom-0 left-0 right-0 pointer-events-none"
+        style={{
+          height: '60px',
+          background: isDarkMode
+            ? `linear-gradient(180deg, transparent 0%, ${themeColors.background.gradientEnd} 100%)`
+            : `linear-gradient(180deg, transparent 0%, ${themeColors.colors.white} 100%)`,
+          zIndex: 1
+        }}
+      />
+      <div className="container mx-auto px-6 relative" style={{ zIndex: 2 }}>
+        <h2 className="text-4xl font-bold text-center mb-6" style={{ color: isDarkMode ? themeColors.colors.white : themeColors.colors.pink[500] }}>Experience</h2>
+
+        <div className="max-w-4xl mx-auto space-y-4">
+          {experiences.map((exp, index) => (
+            <Card key={index} className="border-2 border-pink-100 dark:border-gray-700 hover:border-pink-200 dark:hover:border-gray-600 transition-all duration-300 hover:shadow-lg bg-white/95 dark:bg-gray-800/95">
+              <CardHeader className="pb-2">
+                <div className="flex justify-between items-start">
+                  <div>
+                    <CardTitle className="text-2xl" style={{ color: isDarkMode ? themeColors.colors.pink[300] : themeColors.colors.pink[400] }}>{exp.title}</CardTitle>
+                    <p className="text-lg font-semibold text-gray-700 dark:text-gray-400 mt-1">{exp.company}</p>
+                  </div>
+                  <div className="text-right">
+                    <div className="flex items-center gap-2 text-gray-600 dark:text-gray-400 mb-1">
+                      <Calendar className="h-4 w-4" />
+                      <span className="text-sm">{exp.period}</span>
+                    </div>
+                    <div className="flex items-center gap-2 text-gray-600 dark:text-gray-400">
+                      <MapPin className="h-4 w-4" />
+                      <span className="text-sm">{exp.location}</span>
+                    </div>
+                  </div>
+                </div>
+              </CardHeader>
+              <CardContent className="pt-2">
+                <ul className="space-y-1">
+                  {exp.description.map((item, i) => (
+                    <li key={i} className="flex items-start">
+                      <span className="mr-2" style={{ color: themeColors.primary }}>•</span>
+                      <span className="text-sm" style={{ color: isDarkMode ? themeColors.colors.dark[200] : themeColors.colors.dark[600] }}>{item}</span>
+                    </li>
+                  ))}
+                </ul>
+              </CardContent>
+            </Card>
+          ))}
+        </div>
+      </div>
+    </section>
+  );
+};
+
+export default Experience;
