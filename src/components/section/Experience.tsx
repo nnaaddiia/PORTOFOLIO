@@ -13,11 +13,12 @@ const Experience = () => {
     location: "Indonesia",
     period: "Feb 2026 - Present",
     description: [
-      "Developed and maintained Laravel-based internal web applications by implementing frontend interfaces, backend functionality, database integration, and responsive user interfaces to support business operations",
-      "Performed application testing, debugging, and feature enhancements to improve system reliability, usability, and overall application performance",
-      "Utilized Epicor and Ascend ERP to process Purchase Request Forms (PRF) and Purchase Requisitions (PR), supporting IT procurement activities across multiple companies within the ADR AGRO Group",
-      "Managed procurement documentation, payment records, and IT asset information using GLPI, ensuring accurate documentation, data consistency, and compliance with internal procedures",
-      "Collaborated with software developers, IT personnel, vendors, and internal stakeholders to support application development and daily IT operational processes"
+      "Contributed to the development and maintenance of internal web applications using Laravel, supporting business operations through frontend implementation, backend functionality, and database integration.",
+      "Performed application testing, debugging, and system enhancements to improve software reliability, usability, and maintainability.",
+      "Utilized Epicor and Ascend ERP to process Purchase Request Forms (PRF) and Purchase Requisitions (PR), supporting IT procurement activities across multiple companies within the ADR Group.",
+      "Collaborated with software developers, IT personnel, vendors, and business users to support application development and daily IT operational activities.",
+      "Developed process flowcharts and supporting forms for IT equipment replacement procedures to standardize workflows and improve documentation.",
+      "Prepared SOP documentation for IT equipment and supplies replacement, outlining procedures, responsibilities, and approval processes.",
     ]
   },
   {
