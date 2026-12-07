@@ -233,8 +233,7 @@ const Projects = () => {
     description: "A Laravel-based corporate website for PT Indonesia Fibreboard Industry featuring a custom CMS for managing multilingual content, company profile, CSR, investor relations, and corporate governance pages.",
     technologies: ["Laravel", "PHP", "MySQL", "JavaScript"],
     icon: comingSoon,
-    detailsUrl: "/projects/pt-ifi-website",
-    githubUrl: socialLinks.repositories.projectOne
+    detailsUrl: "https://www.pt-ifi.com/",
   },
   {
     title: "Shopora",
