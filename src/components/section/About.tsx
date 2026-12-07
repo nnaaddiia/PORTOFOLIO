@@ -221,17 +221,19 @@ const About = () => {
                 <button
                   className="hero-action-btn text-sm md:text-base px-4 py-2 md:px-5 md:py-2.5"
                   onClick={() => {
-                    window.open('/resume.pdf', '_blank');
+                    window.open('https://drive.google.com/drive/folders/1ETDQ1CUpVYA0YTJbL880uP-PiWO77Ubo?usp=drive_link', '_blank');
                   }}
                 >
                   Resume →
                 </button>
-                <Link
-                  to="/contact"
+                <a
+                  href="https://wa.me/628XXXXXXXXXX"
+                  target="_blank"
+                  rel="noopener noreferrer"
                   className="hero-action-btn text-sm md:text-base px-4 py-2 md:px-5 md:py-2.5"
                 >
                   Contact →
-                </Link>
+                </a>
               </div>
             </div>
             <div className="hidden md:block" style={{ fontSize: '2rem', lineHeight: '1', fontFamily: 'monospace', minHeight: '150px', color: isDarkMode ? themeColors.primary : themeColors.colors.pink[500] }}>
