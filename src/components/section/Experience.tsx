@@ -33,7 +33,7 @@ const Experience = () => {
     ]
   },
   {
-    title: "Chair, Seminar DSC 2024",
+    title: "Chair Seminar DSC 2024",
     company: "Data Science Club — \"Unveiling AI Magic in Data Science for the Next Generation\"",
     location: "BINUS University",
     period: "Jun 2024 - Oct 2024",
